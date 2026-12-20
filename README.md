@@ -94,6 +94,12 @@ Customers don't want to be in the software business. They want the work done. In
 
 > **AI Workers are the means. Trusted outcomes are the value. Human accountability is the foundation.**
 
+Three more lines guide how you work in this bootcamp:
+
+- **Humans define intent. AI Workers execute. Humans verify outcomes.** How people and AI Workers share the work.
+- **Build. Govern. Verify. Improve.** How you look after an AI Worker over its whole life. The [Panaversity AI Method](docs/panaversity-ai-method.md#what-each-step-leaves-behind) shows the steps where you do each part.
+- **The platforms are rented. The knowledge and the controls are yours.** Why you keep the knowledge, the rules and the tests yourself, whatever model or platform runs the work.
+
 ## The worker you build
 
 **[The ambient worker](docs/ambient-worker.md)** is the guide: the five parts, the maturity scale, the switch and the rules that hold whichever model runs.
