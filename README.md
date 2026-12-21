@@ -36,12 +36,16 @@ The main objective of this bootcamp, and of its sequel [Composable AI Workers](h
 
 Anthropic sells Duet "for work"; OpenAI shows a dot both chasing a price match on a TV and, as a specialist dot, owning a department's work. This Academy builds the worker side, as a vertical product sold to many companies in one industry, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. You don't copy either product. You build the same kind of app on an open stack, and use both as the bar ([why we call them AI Workers](docs/the-always-on-shift.md#why-we-call-them-ai-workers)).
 
-**Three product layers, and the one you build.** As of December 2026, OpenAI and Anthropic ship the same three layers of product:
+## Three layers of AI, and the next one: where this bootcamp fits
+
+<img src="assets/three-layers-here.png" alt="The Three Layers of AI, and the Next One, with Ambient AI Workers marked: Build it on layer 2, Build the worker's own on layer 3. From the top: layer 4, Physical, a forecast for 2027 and beyond, where AI runs machines, robots and devices and only a person restarts after a stop (Anthropic's Model Hardware Standard, in research preview); layer 3, Hands-on, where AI works a computer or browser signed in as you (OpenAI Skydive, Claude in Chrome); layer 2, Proactive, where AI comes to you first within standing rules you set (OpenAI Dots, Claude Duet); layer 1, Chat, where you ask or hand over a task (ChatGPT, Claude). A band at the foot: in every layer, people set the limits, AI acts within them, and people stay accountable." width="100%">
+
+As of December 2026, OpenAI and Anthropic ship the same three layers of product, and the fourth, **physical**, is our forecast for 2027 and beyond. These layers are the map that ties all the Panaversity bootcamps together:
 
 | Layer | What it does | OpenAI | Anthropic |
 | --- | --- | --- | --- |
 | 1. Chat | Answers, runs tasks on a cloud computer or (desktop apps) on folders on your own computer, hands back artifacts (documents, slides, designs), remembers you, keeps work in Projects | ChatGPT | Claude |
-| 2. Proactive | Comes to you first; you approve before it sends | [Dots](https://openai.com/index/introducing-dots/) | [Claude Duet](https://claude.com/product/claude-duet) |
+| 2. Proactive | Comes to you first, within standing rules you set | [Dots](https://openai.com/index/introducing-dots/) | [Claude Duet](https://claude.com/product/claude-duet) |
 | 3. Hands-on | Works a computer or browser for you | [Skydive](https://openai.com/index/meet-skydive/) (operates your desktop by voice or text) | [Claude in Chrome](https://claude.com/chrome) (reads, clicks and fills forms in your Chrome) |
 
 Chat came first, and the race now is on the other two. **This bootcamp builds layer 2, on an open stack, with any model.** It also takes from layer 3, with one difference: Skydive and Claude in Chrome work in *your* computer and browser, signed in as you, while your worker gets *its own* browser and computer (steps 13 and 14), under its own identity (step 10). Its own computer is where it runs; its own identity and scoped credentials decide what it may do; its audit records make it accountable. It needs all three.
@@ -56,9 +60,9 @@ Chat came first, and the race now is on the other two. **This bootcamp builds la
 | Helps you personally | Holds a defined role in the business |
 | You watch what it does | A named human owner answers for its work |
 
-The right-hand column is what you build in this bootcamp, and the reason to build AI Workers rather than only use the newest AI products: a business can hire, limit, audit and replace a worker. In every layer the rule is the same: a person sets the limits, the AI acts within them, and what matters beyond them waits for a person ([sources](docs/sources-and-versions.md#three-layers-of-ai-product)).
+The right-hand column is what you build in this bootcamp, and the reason to build AI Workers rather than only use the newest AI products: a business can hire, limit, audit and replace a worker. **Don't just use the newest AI products. Learn to build the workers.** In every layer the rule is the same: a person sets the limits, the AI acts within them, and what matters beyond them waits for a person ([sources](docs/sources-and-versions.md#three-layers-of-ai-product)).
 
-<img src="assets/three-layers-of-ai.png" alt="The Three Layers of AI Products, and the Next One. Layer 1, Chat (ChatGPT, Claude): it answers, runs tasks on a cloud computer or on your own files through the desktop app, and hands back artifacts; you start the work. Layer 2, Proactive (OpenAI Dots, Claude Duet): it comes to you first; you set standing rules and approve what matters. Layer 3, Hands-on (OpenAI Skydive, Claude in Chrome): it works a computer or browser for you, signed in as you; you approve the actions that matter. Layer 4, Physical, a dashed forecast for 2027 (Anthropic's Model Hardware Standard, in research preview): it senses and acts in the physical world; you set the limits, and only a person can restart a machine after a stop. Each layer lists the book chapters and Panaversity bootcamps that teach it. Along the bottom: in every layer, people set the limits, AI acts within them, and people stay accountable." width="100%">
+See the full picture, with the book chapters and bootcamps for every layer: [the three layers of AI, and the next one](assets/three-layers-of-ai.png). Part IV of the Academy, Physical AI Workers, builds layer 4. Read the full map in the book: [Three Layers and the Next One](https://agentfactory.panaversity.org/three-layers/).
 
 ## The shift: AI that reaches out first
 
