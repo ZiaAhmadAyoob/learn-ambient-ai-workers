@@ -71,7 +71,7 @@ In the autumn of 2026 the two biggest model labs stopped waiting for prompts. Op
 | | Claude Duet | OpenAI Dots |
 | --- | --- | --- |
 | Lives in | Its own app (iOS, Android, Mac, web) | ChatGPT, Slack and Teams |
-| Model | Claude Opus 5.5 | GPT-6 Astra and GPT-6.1 Terra |
+| Model | Claude Opus | GPT-6 Astra and GPT-6.1 Terra |
 | Acts alone when | You set a standing rule | A Custom Rule allows it |
 | Asks before | Sensitive messages, payments, deletions | What its rules or your admin say needs approval |
 | Checked by | A separate classifier | Auto-review, a separate agent |
